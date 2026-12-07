@@ -143,6 +143,10 @@ The assistant's changes are checked like your own, so it cannot leave the trip i
 
 Assistants without MCP can edit the trip folder directly. **Save agent guide** saves a description of the file format and the editing rules that you can give to such an assistant. [Connecting a local AI assistant](ai-assistants.md) walks through the setup with LM Studio.
 
+## A photo book with Jourfin
+
+[Jourfin](https://github.com/travelrepo-org/jourfin), Jourfold's companion for after the trip, turns a trip, its photos and recorded tracks into a photo book, a calendar, a slideshow or a video. When it is installed, **Create a photo book, slideshow or video with Jourfin…** in the trip's menus and the search opens the trip in Jourfin, at the variant you are on and its latest version; changes not yet in a version stay out until you create one. Jourfin only reads the trip and never writes into its folder. When it is not installed, the entry explains it and can show its releases page; nothing is downloaded by itself.
+
 ## About Jourfold
 
 **About Jourfold** (click the version next to the logo, use Settings, or search for it with Ctrl+K) shows the version with its code name and build, the TravelRepo version and trip format, links to the source code, the licenses of Jourfold and TravelRepo, the plugins you have loaded with their licenses and websites, and the open-source components Jourfold includes. **Copy details** copies the versions for a bug report.

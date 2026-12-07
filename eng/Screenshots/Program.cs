@@ -149,6 +149,9 @@ try
                 m.Selected = m.Workspace.State.Trip.Entities.Values.First(e => e.Title == "Day trip to Nikko"); await Capture("nested");
                 m.Selected = m.Workspace.State.Trip.Manifest; await Capture("trip-details");
                 await Dialog(() => m.SearchCommand.ExecuteAsync(null), "palette", m.Strings["Close"]);
+                // "Create a photo book … with Jourfin" where Jourfin is not installed: the explanation and the releases page.
+                m.ExternalTools = new Jourfold.Infrastructure.ExternalTools(Path.Combine(Path.GetTempPath(), "jourfold-no-jourfin-" + Guid.NewGuid().ToString("N")));
+                await Dialog(() => m.OpenInJourfinCommand.ExecuteAsync(null), "jourfin-missing", m.Strings["Cancel"]);
                 m.View = "Costs"; await Dialog(() => m.PayAsync(), "pay", m.Strings["Cancel"]);
                 // The question when the price of a payment with an amount charged changes: the teamLab tickets go from 7600 to 8000 JPY.
                 var tickets = m.Workspace.State.Trip.Entities.Values.First(e => e.Type == "expense" && e.Title == "teamLab tickets");

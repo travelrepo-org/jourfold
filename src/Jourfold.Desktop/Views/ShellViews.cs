@@ -108,6 +108,7 @@ public static class SidebarView
         menu.Items.Add(Item(s["Export"], "download", () => m.ExportCommand.Execute(null)));
         menu.Items.Add(Item(s["ShowInFolder"], "folder-open", () => m.Interaction.Open(m.Workspace!.Repository.Root)));
         menu.Items.Add(Item(s["ConnectAssistant"], "bot", () => m.ConnectAssistantCommand.Execute(null)));
+        menu.Items.Add(Item(s["OpenInJourfin"], "image", () => m.OpenInJourfinCommand.Execute(null)));
         return menu;
     }
 
@@ -247,6 +248,7 @@ public static class HeaderView
         Item(s["SaveACopy"], "copy", () => m.SaveAsCommand.Execute(null));
         Item(s["TripDetails"], "info", () => m.Selected = m.Trip!.Manifest);
         Item(s["ConnectAssistant"], "bot", () => m.ConnectAssistantCommand.Execute(null));
+        Item(s["OpenInJourfin"], "image", () => m.OpenInJourfinCommand.Execute(null));
         menu.Items.Add(new Separator());
         Item(s["CloseTrip"], "log-out", w.CloseTrip);
         return menu;

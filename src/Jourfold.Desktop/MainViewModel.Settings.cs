@@ -140,6 +140,7 @@ public partial class MainViewModel
             Command("Export", s["Export"], "download");
             Command("AddFile", s["AddFile"], "paperclip");
             Command("Assistant", s["ConnectAssistant"], "bot");
+            Command("Jourfin", s["OpenInJourfin"], "image");
             Command("Undo", s["Undo"], "undo-2", Shortcuts.Label("Ctrl+Z"));
             Command("Redo", s["Redo"], "redo-2", Shortcuts.Label("Ctrl+Shift+Z"));
             Command("Library", s["AllTrips"], "layout-grid");
@@ -197,6 +198,7 @@ public partial class MainViewModel
                 case "Settings": await SettingsCommand.ExecuteAsync(null); break;
                 case "About": await AboutCommand.ExecuteAsync(null); break;
                 case "Assistant": await ConnectAssistantCommand.ExecuteAsync(null); break;
+                case "Jourfin": await OpenInJourfinCommand.ExecuteAsync(null); break;
                 case "Theme": SetPreference("Theme", Preference("Theme", "System") == "Dark" ? "Light" : "Dark"); break;
             }
             return;

@@ -2116,5 +2116,12 @@
   "OtherZone": "Andere Zeitzone…",
   "AllZones": "Alle Zeitzonen",
   "SecondTimeOf": "Zweite Zeit: {0}. Andere wählen",
-  "ChooseSecondTime": "Zweite Zeit wählen"
+  "ChooseSecondTime": "Zweite Zeit wählen",
+  "OpenInJourfin": "Mit Jourfin ein Fotobuch, eine Diashow oder ein Video erstellen…",
+  "JourfinMissingTitle": "Jourfin ist nicht installiert",
+  "JourfinMissingBody": "Jourfin ist Jourfolds Begleiter für die Zeit nach der Reise: Es macht aus einer Reise, deinen Fotos und Tracks ein Fotobuch, einen Kalender, eine Diashow oder ein Video. Es ist eine eigene App; sobald sie installiert ist, öffnet das hier die Reise darin.",
+  "JourfinReleases": "Jourfin-Versionen zeigen",
+  "JourfinStarting": "Die Reise wird in Jourfin geöffnet…",
+  "JourfinCannotStart": "Jourfin ließ sich nicht starten.",
+  "JourfinUsesVersion": "Jourfin liest die neueste Version dieser Reise; erstelle eine Version, damit die Änderungen seitdem dabei sind."
 }
